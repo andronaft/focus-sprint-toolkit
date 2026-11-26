@@ -13,7 +13,7 @@ Do only this, for 2 minutes:
 
 > **Write the title. Only the title.**
 
-That is card 8 of 30. [See the whole deck](cards.md), or [draw one at random](docs/index.html).
+That is card 8 of 30. [See the whole deck](cards.md), or [draw one at random](https://andronaft.github.io/focus-sprint-toolkit/).
 
 ## Quick answers
 
@@ -45,7 +45,7 @@ Each page has all five steps in 12 languages.
 
 ## The web page
 
-[`docs/index.html`](docs/index.html) is one self-contained page with four tools: draw a card, tick off tiny steps, count the sprints that fit before you leave, and check how far off a time guess was. It saves nothing and sends nothing.
+**[Open the page](https://andronaft.github.io/focus-sprint-toolkit/)** ([source](docs/index.html)). It is one self-contained page with four tools: draw a card, tick off tiny steps, count the sprints that fit before you leave, and check how far off a time guess was. It saves nothing and sends nothing.
 
 ## Use the data
 

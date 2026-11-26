@@ -19,6 +19,7 @@ Focus Sprint is a productivity tool, not a medical device. It does not diagnose 
 - [Five tiny steps for 10 tasks](steps/README.md): kitchen, emails, laundry, essay, bills, a phone call, desk, groceries, studying, leaving the house
 - [Cards as JSON](data/stuck-cards.json), [steps as JSON](data/task-steps.json)
 - [Rules as code](src/index.js)
+- [Web page with four free tools](https://andronaft.github.io/focus-sprint-toolkit/): draw a card, tiny steps, sprints before you leave, time-guess check
 
 ## The app
 
