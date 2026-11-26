@@ -1,0 +1,28 @@
+# Focus Sprint toolkit
+
+> Free pieces of Focus Sprint, an ADHD-friendly focus timer for iPhone and Android: 30 "I'm stuck" cards, 10 everyday tasks in five tiny steps (both in 12 languages), and the simple rules the app runs on, with short answers to common questions about getting started and planning focus time. The app has no account and no ads; 5, 10, 25 and 50-minute sprints, reminders, forgiving streaks and a shield for 3 apps are free.
+
+Focus Sprint is a productivity tool, not a medical device. It does not diagnose or treat ADHD or any other condition.
+
+## Answers
+
+- [I can't make myself start a task](answers/i-cant-start-a-task.md): 5 minutes, one tiny step, permission to stop
+- [How many focus sprints fit before I have to leave?](answers/how-many-focus-sprints-fit-before-i-leave.md): the formula and a table
+- [Why do tasks take longer than I think?](answers/why-tasks-take-longer-than-i-think.md): your own multiplier, by the median
+- [How long should a focus session be?](answers/how-long-should-a-focus-session-be.md): 5, 10, 25, 50 minutes by energy; a long break after 90
+- [How the app shield works](answers/how-the-app-shield-works.md): a soft pause, and what it can see
+- [What is Focus Sprint?](answers/what-is-focus-sprint.md): features, free and Premium, privacy, languages
+
+## Content
+
+- ["I'm stuck" cards](cards.md): the 30-card starter deck
+- [Five tiny steps for 10 tasks](steps/README.md): kitchen, emails, laundry, essay, bills, a phone call, desk, groceries, studying, leaving the house
+- [Cards as JSON](data/stuck-cards.json), [steps as JSON](data/task-steps.json)
+- [Rules as code](src/index.js)
+
+## The app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint)
+- [App Store](https://apps.apple.com/app/id6830184503)
+- [About the app](https://zhukovskyi.space/apps/focus-sprint/)
+- [Privacy policy](https://zhukovskyi.space/apps/focus-sprint/privacy/)

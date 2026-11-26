@@ -1,0 +1,1483 @@
+{
+  "about": "The 10 free ready-made plans from the Focus Sprint app: a task that is hard to start and five tiny steps. Own texts, CC BY 4.0.",
+  "languages": {
+    "en": "English",
+    "uk": "Українська",
+    "es": "Español",
+    "pt": "Português",
+    "fr": "Français",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pl": "Polski",
+    "tr": "Türkçe",
+    "ja": "日本語",
+    "ko": "한국어",
+    "zh": "中文"
+  },
+  "tasks": {
+    "en": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Tidy the kitchen",
+        "steps": [
+          "Put all the dishes in the sink",
+          "Wash or load 5 things",
+          "Wipe one counter",
+          "Take out the trash",
+          "Put 5 things back where they live"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Reply to emails",
+        "steps": [
+          "Open the inbox, nothing else",
+          "Star the 3 that matter most",
+          "Answer the easiest one",
+          "Answer the next one",
+          "Archive what needs no reply"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Do the laundry",
+        "steps": [
+          "Gather the clothes into one pile",
+          "Sort out the darks",
+          "Start the machine",
+          "Set a timer for when it's done",
+          "Hang up or fold one load"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Start an essay or report",
+        "steps": [
+          "Open a new doc and name it",
+          "Write a rough title",
+          "List 3 things you want to say",
+          "Write one messy sentence for each",
+          "Pick the part to grow first"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Pay the bills",
+        "steps": [
+          "Find the bill or open the app",
+          "Check the amount and due date",
+          "Pay one bill",
+          "Save the receipt",
+          "Note the next due date"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Make the call you keep putting off",
+        "steps": [
+          "Find the number",
+          "Write down 2 things to say",
+          "Get water, sit somewhere quiet",
+          "Dial",
+          "Note what you agreed"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Clear the desk",
+        "steps": [
+          "Take the cups and plates away",
+          "Throw out the rubbish",
+          "Stack the papers in one pile",
+          "Gather pens and cables in one spot",
+          "Wipe the surface"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Plan the groceries",
+        "steps": [
+          "Look in the fridge",
+          "Check the basics you always need",
+          "Pick 3 meals for this week",
+          "List what they need",
+          "Put the list on your phone"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Study for a test",
+        "steps": [
+          "Pick just one topic",
+          "Find the notes or pages",
+          "Read one page",
+          "Write 3 key points from memory",
+          "Check what you missed"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Get ready to leave the house",
+        "steps": [
+          "Check when you need to leave",
+          "Get dressed",
+          "Keys, wallet and phone in one spot",
+          "Pack your bag",
+          "Shoes and jacket on"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Прибрати кухню",
+        "steps": [
+          "Зібрати весь посуд у мийку",
+          "Помити або завантажити 5 речей",
+          "Протерти одну стільницю",
+          "Винести сміття",
+          "Покласти 5 речей на свої місця"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Відповісти на листи",
+        "steps": [
+          "Відкрити пошту, більше нічого",
+          "Позначити 3 найважливіші",
+          "Відповісти на найлегший",
+          "Відповісти на наступний",
+          "Архівувати те, що без відповіді"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Попрати речі",
+        "steps": [
+          "Зібрати одяг в одну купу",
+          "Відкласти темне",
+          "Запустити пральку",
+          "Поставити таймер на кінець прання",
+          "Розвісити або скласти одну партію"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Почати реферат чи звіт",
+        "steps": [
+          "Створити документ і назвати його",
+          "Написати чорнову назву",
+          "Записати 3 думки, які хочеш сказати",
+          "До кожної — одне незграбне речення",
+          "Обрати частину, яку розвинеш першою"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Оплатити рахунки",
+        "steps": [
+          "Знайти рахунок або відкрити застосунок",
+          "Перевірити суму й дату",
+          "Оплатити один рахунок",
+          "Зберегти квитанцію",
+          "Записати наступну дату оплати"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Зробити дзвінок, який відкладаєш",
+        "steps": [
+          "Знайти номер",
+          "Записати 2 речі, які треба сказати",
+          "Узяти води й сісти в тиші",
+          "Набрати номер",
+          "Записати, про що домовились"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Розібрати стіл",
+        "steps": [
+          "Віднести чашки й тарілки",
+          "Викинути сміття",
+          "Скласти папери в одну стопку",
+          "Зібрати ручки й дроти в одне місце",
+          "Протерти поверхню"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Спланувати покупки",
+        "steps": [
+          "Заглянути в холодильник",
+          "Перевірити базові продукти",
+          "Обрати 3 страви на тиждень",
+          "Записати, що для них треба",
+          "Зберегти список у телефоні"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Підготуватися до тесту",
+        "steps": [
+          "Обрати лише одну тему",
+          "Знайти конспект або сторінки",
+          "Прочитати одну сторінку",
+          "Записати 3 головні думки з пам'яті",
+          "Звірити, що пропущено"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Зібратися вийти з дому",
+        "steps": [
+          "Перевірити, коли треба виходити",
+          "Одягнутися",
+          "Ключі, гаманець і телефон в одне місце",
+          "Зібрати сумку",
+          "Взутися й одягнути куртку"
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Ordenar la cocina",
+        "steps": [
+          "Lleva todos los platos al fregadero",
+          "Lava o mete 5 cosas",
+          "Limpia una encimera",
+          "Saca la basura",
+          "Guarda 5 cosas en su sitio"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Responder correos",
+        "steps": [
+          "Abre la bandeja, nada más",
+          "Marca los 3 más importantes",
+          "Responde el más fácil",
+          "Responde el siguiente",
+          "Archiva lo que no necesita respuesta"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Hacer la colada",
+        "steps": [
+          "Junta la ropa en un montón",
+          "Separa la oscura",
+          "Pon la lavadora",
+          "Pon un temporizador para el final",
+          "Tiende o dobla una tanda"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Empezar un trabajo o informe",
+        "steps": [
+          "Abre un documento y ponle nombre",
+          "Escribe un título provisional",
+          "Anota 3 ideas que quieres decir",
+          "Una frase torpe para cada una",
+          "Elige la parte que ampliarás primero"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Pagar facturas",
+        "steps": [
+          "Busca la factura o abre la app",
+          "Revisa el importe y la fecha",
+          "Paga una factura",
+          "Guarda el justificante",
+          "Apunta la próxima fecha de pago"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Hacer esa llamada que evitas",
+        "steps": [
+          "Busca el número",
+          "Apunta 2 cosas que decir",
+          "Coge agua y siéntate tranquilo",
+          "Marca",
+          "Apunta lo que acordasteis"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Despejar el escritorio",
+        "steps": [
+          "Llévate tazas y platos",
+          "Tira la basura",
+          "Apila los papeles en un montón",
+          "Junta bolis y cables en un sitio",
+          "Limpia la superficie"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Planear la compra",
+        "steps": [
+          "Mira en la nevera",
+          "Revisa lo básico de siempre",
+          "Elige 3 comidas para la semana",
+          "Apunta lo que necesitan",
+          "Guarda la lista en el móvil"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Estudiar para un examen",
+        "steps": [
+          "Elige un solo tema",
+          "Busca los apuntes o páginas",
+          "Lee una página",
+          "Escribe 3 ideas clave de memoria",
+          "Revisa lo que se te escapó"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Prepararte para salir de casa",
+        "steps": [
+          "Mira a qué hora tienes que salir",
+          "Vístete",
+          "Llaves, cartera y móvil en un sitio",
+          "Prepara la bolsa",
+          "Zapatos y chaqueta puestos"
+        ]
+      }
+    ],
+    "pt": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Arrumar a cozinha",
+        "steps": [
+          "Leve toda a louça para a pia",
+          "Lave ou coloque 5 coisas na máquina",
+          "Limpe uma bancada",
+          "Leve o lixo para fora",
+          "Guarde 5 coisas no lugar"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Responder e-mails",
+        "steps": [
+          "Abra a caixa de entrada, só isso",
+          "Marque os 3 mais importantes",
+          "Responda o mais fácil",
+          "Responda o próximo",
+          "Arquive o que não precisa de resposta"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Lavar a roupa",
+        "steps": [
+          "Junte a roupa numa pilha",
+          "Separe a roupa escura",
+          "Ligue a máquina",
+          "Ponha um timer para o fim",
+          "Estenda ou dobre uma leva"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Começar um trabalho ou relatório",
+        "steps": [
+          "Abra um documento e dê um nome",
+          "Escreva um título provisório",
+          "Anote 3 ideias que quer dizer",
+          "Uma frase meio torta para cada",
+          "Escolha a parte para crescer primeiro"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Pagar as contas",
+        "steps": [
+          "Ache a conta ou abra o app",
+          "Confira o valor e a data",
+          "Pague uma conta",
+          "Guarde o comprovante",
+          "Anote o próximo vencimento"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Fazer a ligação que você adia",
+        "steps": [
+          "Ache o número",
+          "Anote 2 coisas para dizer",
+          "Pegue água e sente num lugar calmo",
+          "Ligue",
+          "Anote o que combinaram"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Limpar a mesa",
+        "steps": [
+          "Tire xícaras e pratos",
+          "Jogue o lixo fora",
+          "Junte os papéis numa pilha",
+          "Junte canetas e cabos num lugar",
+          "Limpe a superfície"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Planejar as compras",
+        "steps": [
+          "Olhe a geladeira",
+          "Confira o básico de sempre",
+          "Escolha 3 refeições da semana",
+          "Liste o que elas precisam",
+          "Salve a lista no celular"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Estudar para uma prova",
+        "steps": [
+          "Escolha um só tema",
+          "Ache as anotações ou páginas",
+          "Leia uma página",
+          "Escreva 3 pontos de memória",
+          "Confira o que faltou"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Se arrumar para sair de casa",
+        "steps": [
+          "Veja a hora em que precisa sair",
+          "Vista-se",
+          "Chaves, carteira e celular num lugar",
+          "Arrume a bolsa",
+          "Sapatos e casaco"
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Ranger la cuisine",
+        "steps": [
+          "Mettre toute la vaisselle dans l'évier",
+          "Laver ou ranger 5 objets",
+          "Essuyer un plan de travail",
+          "Sortir la poubelle",
+          "Ranger 5 choses à leur place"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Répondre aux e-mails",
+        "steps": [
+          "Ouvrir la boîte, rien d'autre",
+          "Marquer les 3 plus importants",
+          "Répondre au plus facile",
+          "Répondre au suivant",
+          "Archiver ce qui n'attend pas de réponse"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Faire la lessive",
+        "steps": [
+          "Rassembler le linge en un tas",
+          "Mettre le foncé à part",
+          "Lancer la machine",
+          "Mettre un minuteur pour la fin",
+          "Étendre ou plier une fournée"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Commencer un devoir ou un rapport",
+        "steps": [
+          "Ouvrir un document et le nommer",
+          "Écrire un titre provisoire",
+          "Noter 3 idées à faire passer",
+          "Une phrase maladroite pour chacune",
+          "Choisir la partie à développer d'abord"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Payer les factures",
+        "steps": [
+          "Trouver la facture ou ouvrir l'appli",
+          "Vérifier le montant et la date",
+          "Payer une facture",
+          "Garder le reçu",
+          "Noter la prochaine échéance"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Passer l'appel que tu repousses",
+        "steps": [
+          "Trouver le numéro",
+          "Noter 2 choses à dire",
+          "Prendre de l'eau, s'installer au calme",
+          "Composer le numéro",
+          "Noter ce qui a été convenu"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Dégager le bureau",
+        "steps": [
+          "Emporter tasses et assiettes",
+          "Jeter les déchets",
+          "Empiler les papiers en un tas",
+          "Réunir stylos et câbles au même endroit",
+          "Essuyer la surface"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Préparer les courses",
+        "steps": [
+          "Regarder dans le frigo",
+          "Vérifier les basiques",
+          "Choisir 3 repas pour la semaine",
+          "Noter ce qu'il leur faut",
+          "Mettre la liste sur ton téléphone"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Réviser pour un contrôle",
+        "steps": [
+          "Choisir un seul sujet",
+          "Trouver les notes ou les pages",
+          "Lire une page",
+          "Écrire 3 idées clés de mémoire",
+          "Vérifier ce qui manque"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Se préparer à sortir",
+        "steps": [
+          "Vérifier l'heure de départ",
+          "S'habiller",
+          "Clés, portefeuille et téléphone au même endroit",
+          "Préparer le sac",
+          "Chaussures et veste"
+        ]
+      }
+    ],
+    "de": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Küche aufräumen",
+        "steps": [
+          "Alles Geschirr in die Spüle",
+          "5 Teile spülen oder einräumen",
+          "Eine Arbeitsfläche abwischen",
+          "Müll rausbringen",
+          "5 Dinge an ihren Platz räumen"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "E-Mails beantworten",
+        "steps": [
+          "Nur das Postfach öffnen",
+          "Die 3 wichtigsten markieren",
+          "Die leichteste beantworten",
+          "Die nächste beantworten",
+          "Archivieren, was keine Antwort braucht"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Wäsche waschen",
+        "steps": [
+          "Wäsche auf einen Haufen",
+          "Dunkles aussortieren",
+          "Maschine starten",
+          "Timer fürs Ende stellen",
+          "Eine Ladung aufhängen oder falten"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Hausarbeit oder Bericht anfangen",
+        "steps": [
+          "Dokument anlegen und benennen",
+          "Einen Arbeitstitel schreiben",
+          "3 Dinge notieren, die du sagen willst",
+          "Zu jedem einen holprigen Satz",
+          "Den Teil wählen, der zuerst wächst"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Rechnungen bezahlen",
+        "steps": [
+          "Rechnung finden oder App öffnen",
+          "Betrag und Frist prüfen",
+          "Eine Rechnung bezahlen",
+          "Beleg speichern",
+          "Nächste Frist notieren"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Den Anruf machen, den du aufschiebst",
+        "steps": [
+          "Nummer heraussuchen",
+          "2 Punkte aufschreiben",
+          "Wasser holen, ruhig hinsetzen",
+          "Wählen",
+          "Notieren, was ihr vereinbart habt"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Schreibtisch freiräumen",
+        "steps": [
+          "Tassen und Teller wegbringen",
+          "Müll wegwerfen",
+          "Papiere auf einen Stapel",
+          "Stifte und Kabel an einen Ort",
+          "Fläche abwischen"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Einkauf planen",
+        "steps": [
+          "In den Kühlschrank schauen",
+          "Die Basics prüfen",
+          "3 Gerichte für die Woche wählen",
+          "Notieren, was dafür fehlt",
+          "Liste aufs Handy"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Für eine Prüfung lernen",
+        "steps": [
+          "Nur ein Thema wählen",
+          "Notizen oder Seiten finden",
+          "Eine Seite lesen",
+          "3 Kernpunkte aus dem Kopf aufschreiben",
+          "Prüfen, was gefehlt hat"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Fertig machen zum Rausgehen",
+        "steps": [
+          "Prüfen, wann du los musst",
+          "Anziehen",
+          "Schlüssel, Geldbeutel, Handy an einen Ort",
+          "Tasche packen",
+          "Schuhe und Jacke an"
+        ]
+      }
+    ],
+    "it": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Riordinare la cucina",
+        "steps": [
+          "Metti tutti i piatti nel lavello",
+          "Lava o carica 5 cose",
+          "Pulisci un piano",
+          "Porta fuori la spazzatura",
+          "Rimetti 5 cose al loro posto"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Rispondere alle email",
+        "steps": [
+          "Apri la posta, nient'altro",
+          "Segna le 3 più importanti",
+          "Rispondi alla più facile",
+          "Rispondi alla successiva",
+          "Archivia quelle senza risposta"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Fare il bucato",
+        "steps": [
+          "Raccogli i vestiti in un mucchio",
+          "Separa i capi scuri",
+          "Avvia la lavatrice",
+          "Metti un timer per la fine",
+          "Stendi o piega un carico"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Iniziare una tesina o un report",
+        "steps": [
+          "Apri un documento e dagli un nome",
+          "Scrivi un titolo provvisorio",
+          "Annota 3 cose che vuoi dire",
+          "Una frase goffa per ciascuna",
+          "Scegli la parte da sviluppare per prima"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Pagare le bollette",
+        "steps": [
+          "Trova la bolletta o apri l'app",
+          "Controlla importo e scadenza",
+          "Paga una bolletta",
+          "Salva la ricevuta",
+          "Annota la prossima scadenza"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Fare la telefonata che rimandi",
+        "steps": [
+          "Trova il numero",
+          "Scrivi 2 cose da dire",
+          "Prendi dell'acqua, siediti tranquillo",
+          "Chiama",
+          "Annota cosa avete deciso"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Liberare la scrivania",
+        "steps": [
+          "Porta via tazze e piatti",
+          "Butta i rifiuti",
+          "Metti le carte in una pila",
+          "Raduna penne e cavi in un posto",
+          "Pulisci il piano"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Pianificare la spesa",
+        "steps": [
+          "Guarda nel frigo",
+          "Controlla le basi di sempre",
+          "Scegli 3 pasti per la settimana",
+          "Scrivi cosa serve",
+          "Metti la lista sul telefono"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Studiare per una verifica",
+        "steps": [
+          "Scegli un solo argomento",
+          "Trova appunti o pagine",
+          "Leggi una pagina",
+          "Scrivi 3 punti chiave a memoria",
+          "Controlla cosa ti è sfuggito"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Prepararsi per uscire",
+        "steps": [
+          "Controlla quando devi uscire",
+          "Vestiti",
+          "Chiavi, portafoglio e telefono in un posto",
+          "Prepara la borsa",
+          "Scarpe e giacca"
+        ]
+      }
+    ],
+    "pl": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Ogarnąć kuchnię",
+        "steps": [
+          "Wszystkie naczynia do zlewu",
+          "Umyj lub włóż do zmywarki 5 rzeczy",
+          "Przetrzyj jeden blat",
+          "Wynieś śmieci",
+          "Odłóż 5 rzeczy na miejsce"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "Odpisać na maile",
+        "steps": [
+          "Otwórz skrzynkę, nic więcej",
+          "Oznacz 3 najważniejsze",
+          "Odpisz na najłatwiejszy",
+          "Odpisz na kolejny",
+          "Zarchiwizuj te bez odpowiedzi"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Zrobić pranie",
+        "steps": [
+          "Zbierz ubrania w jedną kupkę",
+          "Odłóż ciemne",
+          "Włącz pralkę",
+          "Ustaw minutnik na koniec",
+          "Powieś lub złóż jedno pranie"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Zacząć wypracowanie lub raport",
+        "steps": [
+          "Otwórz dokument i nazwij go",
+          "Napisz roboczy tytuł",
+          "Zapisz 3 rzeczy, które chcesz powiedzieć",
+          "Do każdej jedno niezgrabne zdanie",
+          "Wybierz część do rozwinięcia najpierw"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Zapłacić rachunki",
+        "steps": [
+          "Znajdź rachunek lub otwórz aplikację",
+          "Sprawdź kwotę i termin",
+          "Zapłać jeden rachunek",
+          "Zapisz potwierdzenie",
+          "Zanotuj następny termin"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Zadzwonić tam, gdzie odkładasz",
+        "steps": [
+          "Znajdź numer",
+          "Zapisz 2 rzeczy do powiedzenia",
+          "Weź wodę i usiądź w ciszy",
+          "Wybierz numer",
+          "Zanotuj, co ustaliliście"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Uprzątnąć biurko",
+        "steps": [
+          "Odnieś kubki i talerze",
+          "Wyrzuć śmieci",
+          "Papiery w jedną stertę",
+          "Długopisy i kable w jedno miejsce",
+          "Przetrzyj blat"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Zaplanować zakupy",
+        "steps": [
+          "Zajrzyj do lodówki",
+          "Sprawdź podstawy",
+          "Wybierz 3 posiłki na tydzień",
+          "Wypisz, czego do nich trzeba",
+          "Zapisz listę w telefonie"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Uczyć się do sprawdzianu",
+        "steps": [
+          "Wybierz tylko jeden temat",
+          "Znajdź notatki lub strony",
+          "Przeczytaj jedną stronę",
+          "Zapisz 3 kluczowe rzeczy z pamięci",
+          "Sprawdź, co umknęło"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Przygotować się do wyjścia",
+        "steps": [
+          "Sprawdź, kiedy musisz wyjść",
+          "Ubierz się",
+          "Klucze, portfel, telefon w jedno miejsce",
+          "Spakuj torbę",
+          "Buty i kurtka"
+        ]
+      }
+    ],
+    "tr": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "Mutfağı toparla",
+        "steps": [
+          "Tüm bulaşıkları lavaboya koy",
+          "5 parça yıka ya da makineye diz",
+          "Bir tezgâhı sil",
+          "Çöpü çıkar",
+          "5 şeyi yerine kaldır"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "E-postaları yanıtla",
+        "steps": [
+          "Sadece gelen kutusunu aç",
+          "En önemli 3'ünü işaretle",
+          "En kolayını yanıtla",
+          "Sıradakini yanıtla",
+          "Yanıt gerektirmeyenleri arşivle"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "Çamaşır yıka",
+        "steps": [
+          "Kıyafetleri tek yığında topla",
+          "Koyuları ayır",
+          "Makineyi çalıştır",
+          "Bitişe zamanlayıcı kur",
+          "Bir makineyi as ya da katla"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "Ödeve ya da rapora başla",
+        "steps": [
+          "Yeni belge aç ve adlandır",
+          "Taslak bir başlık yaz",
+          "Söylemek istediğin 3 şeyi yaz",
+          "Her biri için bir dağınık cümle",
+          "Önce büyüteceğin kısmı seç"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "Faturaları öde",
+        "steps": [
+          "Faturayı bul ya da uygulamayı aç",
+          "Tutarı ve son tarihi kontrol et",
+          "Bir faturayı öde",
+          "Dekontu kaydet",
+          "Sonraki son tarihi not al"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "Ertelediğin aramayı yap",
+        "steps": [
+          "Numarayı bul",
+          "Söyleyeceğin 2 şeyi yaz",
+          "Su al, sessiz bir yere otur",
+          "Ara",
+          "Neyde anlaştığınızı not al"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "Masayı boşalt",
+        "steps": [
+          "Bardak ve tabakları götür",
+          "Çöpleri at",
+          "Kâğıtları tek yığın yap",
+          "Kalem ve kabloları bir yere topla",
+          "Yüzeyi sil"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "Alışverişi planla",
+        "steps": [
+          "Buzdolabına bak",
+          "Temel ihtiyaçları kontrol et",
+          "Bu hafta için 3 yemek seç",
+          "Gerekenleri listele",
+          "Listeyi telefona kaydet"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "Sınava çalış",
+        "steps": [
+          "Tek bir konu seç",
+          "Notları ya da sayfaları bul",
+          "Bir sayfa oku",
+          "Akıldan 3 ana nokta yaz",
+          "Kaçırdıklarını kontrol et"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "Evden çıkmaya hazırlan",
+        "steps": [
+          "Ne zaman çıkman gerektiğine bak",
+          "Giyin",
+          "Anahtar, cüzdan, telefon bir yerde",
+          "Çantanı hazırla",
+          "Ayakkabı ve ceket"
+        ]
+      }
+    ],
+    "ja": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "キッチンを片づける",
+        "steps": [
+          "食器を全部シンクへ",
+          "5つ洗うか食洗機に入れる",
+          "調理台を1か所拭く",
+          "ゴミを出す",
+          "5つを元の場所に戻す"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "メールに返信する",
+        "steps": [
+          "受信箱だけ開く",
+          "大事な3通に印をつける",
+          "いちばん簡単な1通に返信",
+          "次の1通に返信",
+          "返信不要のものをアーカイブ"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "洗濯をする",
+        "steps": [
+          "服を1か所に集める",
+          "濃い色を分ける",
+          "洗濯機を回す",
+          "終わる時間にタイマー",
+          "1回分を干すかたたむ"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "レポートを書き始める",
+        "steps": [
+          "新しい文書を作って名前をつける",
+          "仮のタイトルを書く",
+          "言いたいことを3つ書く",
+          "それぞれに雑な一文を書く",
+          "最初に広げる部分を選ぶ"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "支払いを済ませる",
+        "steps": [
+          "請求書を探すかアプリを開く",
+          "金額と期限を確認",
+          "1件だけ払う",
+          "控えを保存する",
+          "次の期限をメモする"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "先延ばしの電話をかける",
+        "steps": [
+          "番号を探す",
+          "話すことを2つ書く",
+          "水を用意して静かな所に座る",
+          "電話をかける",
+          "決まったことをメモ"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "机の上を片づける",
+        "steps": [
+          "カップとお皿を下げる",
+          "ゴミを捨てる",
+          "書類を1つの山にまとめる",
+          "ペンとケーブルを1か所に",
+          "表面を拭く"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "買い物の計画を立てる",
+        "steps": [
+          "冷蔵庫をのぞく",
+          "いつもの基本品を確認",
+          "今週の献立を3つ決める",
+          "必要なものを書き出す",
+          "リストをスマホに保存"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "テスト勉強をする",
+        "steps": [
+          "テーマを1つだけ選ぶ",
+          "ノートやページを探す",
+          "1ページ読む",
+          "覚えた要点を3つ書く",
+          "抜けていた所を確認"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "出かける準備をする",
+        "steps": [
+          "出る時間を確認",
+          "着替える",
+          "鍵・財布・スマホを1か所に",
+          "かばんを用意",
+          "靴と上着"
+        ]
+      }
+    ],
+    "ko": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "부엌 정리하기",
+        "steps": [
+          "설거지거리를 모두 싱크대로",
+          "5개만 씻거나 식기세척기에 넣기",
+          "조리대 한 곳 닦기",
+          "쓰레기 버리기",
+          "물건 5개 제자리에 두기"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "이메일 답장하기",
+        "steps": [
+          "받은편지함만 열기",
+          "가장 중요한 3개 표시",
+          "가장 쉬운 것에 답장",
+          "다음 것에 답장",
+          "답장이 필요 없는 건 보관"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "빨래하기",
+        "steps": [
+          "옷을 한곳에 모으기",
+          "어두운 옷 분리",
+          "세탁기 돌리기",
+          "끝나는 시간에 타이머",
+          "한 번 분량 널거나 개기"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "과제나 보고서 시작하기",
+        "steps": [
+          "새 문서를 열고 이름 붙이기",
+          "임시 제목 쓰기",
+          "하고 싶은 말 3가지 적기",
+          "각각 엉성한 문장 하나씩",
+          "먼저 키울 부분 고르기"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "공과금 내기",
+        "steps": [
+          "고지서 찾기 또는 앱 열기",
+          "금액과 기한 확인",
+          "하나만 납부",
+          "영수증 저장",
+          "다음 기한 메모"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "미뤄 온 전화 걸기",
+        "steps": [
+          "번호 찾기",
+          "할 말 2가지 적기",
+          "물 한 잔 들고 조용한 곳에 앉기",
+          "전화 걸기",
+          "합의한 내용 메모"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "책상 치우기",
+        "steps": [
+          "컵과 접시 치우기",
+          "쓰레기 버리기",
+          "서류를 한 더미로",
+          "펜과 케이블을 한곳에",
+          "표면 닦기"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "장보기 계획하기",
+        "steps": [
+          "냉장고 들여다보기",
+          "늘 필요한 기본 품목 확인",
+          "이번 주 식사 3개 정하기",
+          "필요한 재료 적기",
+          "목록을 휴대폰에 저장"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "시험 공부하기",
+        "steps": [
+          "주제 하나만 고르기",
+          "노트나 페이지 찾기",
+          "한 페이지 읽기",
+          "기억나는 핵심 3가지 쓰기",
+          "놓친 부분 확인"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "외출 준비하기",
+        "steps": [
+          "나갈 시간 확인",
+          "옷 입기",
+          "열쇠·지갑·휴대폰 한곳에",
+          "가방 챙기기",
+          "신발과 겉옷"
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "id": "kitchen",
+        "emoji": "🍽️",
+        "title": "收拾厨房",
+        "steps": [
+          "把所有碗碟放进水槽",
+          "洗 5 样或放进洗碗机",
+          "擦一块台面",
+          "倒垃圾",
+          "把 5 样东西放回原处"
+        ]
+      },
+      {
+        "id": "emails",
+        "emoji": "📧",
+        "title": "回复邮件",
+        "steps": [
+          "只打开收件箱",
+          "标出最重要的 3 封",
+          "回最容易的一封",
+          "回下一封",
+          "归档不用回的"
+        ]
+      },
+      {
+        "id": "laundry",
+        "emoji": "🧺",
+        "title": "洗衣服",
+        "steps": [
+          "把衣服堆成一堆",
+          "挑出深色衣物",
+          "启动洗衣机",
+          "设好结束时间的计时器",
+          "晾好或叠好一批"
+        ]
+      },
+      {
+        "id": "essay",
+        "emoji": "✍️",
+        "title": "开始写论文或报告",
+        "steps": [
+          "新建文档并命名",
+          "写个临时标题",
+          "列出想说的 3 点",
+          "每点写一句粗糙的话",
+          "选出先展开的部分"
+        ]
+      },
+      {
+        "id": "bills",
+        "emoji": "💳",
+        "title": "缴账单",
+        "steps": [
+          "找到账单或打开应用",
+          "核对金额和截止日期",
+          "先付一笔",
+          "保存凭证",
+          "记下下次截止日期"
+        ]
+      },
+      {
+        "id": "call",
+        "emoji": "📞",
+        "title": "打那个一直拖着的电话",
+        "steps": [
+          "找到号码",
+          "写下要说的 2 件事",
+          "倒杯水，找个安静地方坐下",
+          "拨号",
+          "记下谈妥的事"
+        ]
+      },
+      {
+        "id": "desk",
+        "emoji": "🗂️",
+        "title": "清理书桌",
+        "steps": [
+          "拿走杯子和盘子",
+          "扔掉垃圾",
+          "把纸张叠成一摞",
+          "笔和线放到一处",
+          "擦干净桌面"
+        ]
+      },
+      {
+        "id": "groceries",
+        "emoji": "🛒",
+        "title": "计划买菜",
+        "steps": [
+          "看看冰箱",
+          "检查常备品",
+          "选 3 道这周的菜",
+          "列出需要的材料",
+          "把清单存到手机"
+        ]
+      },
+      {
+        "id": "study",
+        "emoji": "📚",
+        "title": "复习备考",
+        "steps": [
+          "只选一个主题",
+          "找到笔记或页码",
+          "读一页",
+          "凭记忆写 3 个要点",
+          "核对漏掉的"
+        ]
+      },
+      {
+        "id": "leave",
+        "emoji": "🚪",
+        "title": "准备出门",
+        "steps": [
+          "看看几点要出门",
+          "换衣服",
+          "钥匙、钱包、手机放一起",
+          "收拾包",
+          "穿鞋和外套"
+        ]
+      }
+    ]
+  }
+}

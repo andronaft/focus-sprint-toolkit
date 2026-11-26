@@ -1,0 +1,18 @@
+{
+  "name": "focus-sprint-toolkit",
+  "version": "1.0.0",
+  "description": "Small free tools for starting a task you keep putting off: 30 'I'm stuck' cards and 10 five-step plans in 12 languages, plus the simple maths behind the Focus Sprint ADHD focus timer.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src", "data"],
+  "scripts": {
+    "test": "node --test",
+    "build": "node tools/build.js"
+  },
+  "keywords": ["focus", "adhd", "pomodoro", "focus-timer", "procrastination", "getting-started", "task-initiation", "body-doubling", "time-blindness", "productivity"],
+  "author": "Dre Dev (https://zhukovskyi.space)",
+  "license": "MIT",
+  "homepage": "https://zhukovskyi.space/apps/focus-sprint/",
+  "engines": { "node": ">=18" }
+}

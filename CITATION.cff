@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Focus Sprint toolkit: I'm stuck cards, tiny steps and focus sprint rules"
+message: "If you reuse these texts or rules, please credit them like this."
+type: software
+authors:
+  - name: "Dre Dev"
+    website: "https://zhukovskyi.space"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+url: "https://zhukovskyi.space/apps/focus-sprint/"
+repository-code: "https://github.com/andronaft/focus-sprint-toolkit"
+keywords: [focus timer, ADHD, pomodoro, getting started, procrastination, body doubling]

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can't start a task? Free "I'm stuck" cards, tiny steps and a sprint planner | Focus Sprint</title>
+<meta name="description" content="Free tools for a task that won't start: draw an &quot;I'm stuck&quot; card, break the task into 5 tiny steps, see how many focus sprints fit before you leave, and find your own time multiplier. 12 languages, nothing to install.">
+<meta property="og:title" content="Can't start a task? Draw a card.">
+<meta property="og:description" content="30 tiny ways into any task, 10 five-step plans, a sprint planner and a time-guess checker. Free, in 12 languages.">
+<meta property="og:type" content="website">
+<!--LD-->
+<style>
+:root{--bg:#fbfaff;--ink:#231d3d;--muted:#6a6390;--grape:#6c4ce0;--grape-d:#4f33b8;--card:#fff;--line:#e6e1f7;--sun:#ffc23d;--sun-d:#d99a12;--green:#2fae6b;--soft:#f1edff}
+@media (prefers-color-scheme:dark){:root{--bg:#17132b;--ink:#f1eeff;--muted:#a9a1d6;--grape:#8f76f5;--grape-d:#6c4ce0;--card:#211b3c;--line:#342b5c;--soft:#2a2350;--sun:#ffc23d;--sun-d:#b98310}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded","Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 72px}
+header{text-align:center;padding:20px 0 8px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:24px;margin:0 0 6px;text-wrap:balance}
+h3{font-size:18px;margin:28px 0 8px}
+p{margin:0 0 12px}.lead{color:var(--muted);max-width:34em;margin:0 auto 8px}
+.muted{color:var(--muted);font-size:15px}
+a{color:var(--grape)}
+section{background:var(--card);border:2px solid var(--line);border-bottom-width:6px;border-radius:22px;padding:22px 20px;margin:22px 0}
+.tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--grape);margin-bottom:4px}
+button,.btn{font:inherit;font-weight:800;border:0;border-radius:16px;padding:13px 20px;cursor:pointer;color:#fff;background:var(--grape);box-shadow:0 5px 0 var(--grape-d);text-decoration:none;display:inline-block}
+button:active,.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--grape-d)}
+button:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn.sun{background:var(--sun);color:#3a2a00;box-shadow:0 5px 0 var(--sun-d)}
+select,input{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px;max-width:100%}
+label{font-weight:700;font-size:15px;display:block;margin:0 0 4px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}
+.row>div{flex:1 1 150px;min-width:0}.row select,.row input{width:100%}
+.cardface{background:var(--soft);border-radius:18px;padding:26px 20px;margin:14px 0;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(20px,4.4vw,26px);font-weight:800;line-height:1.3;text-wrap:balance}
+.result{background:var(--soft);border-radius:16px;padding:16px 18px;margin-top:6px;font-weight:700}
+.result b{font-size:30px;color:var(--grape);font-variant-numeric:tabular-nums}
+ol.steps{list-style:none;padding:0;margin:12px 0 0;counter-reset:s}
+ol.steps li{counter-increment:s;margin:8px 0}
+ol.steps label{display:flex;gap:12px;align-items:center;font-weight:700;font-size:17px;background:var(--soft);border-radius:14px;padding:12px 14px;cursor:pointer}
+ol.steps input{width:22px;height:22px;accent-color:var(--green);flex:none}
+ol.steps input:checked+span{text-decoration:line-through;color:var(--muted)}
+details{border-top:2px solid var(--line);padding:12px 0}details:first-of-type{border-top:0}
+summary{font-weight:800;cursor:pointer}details p{margin:8px 0 0;color:var(--muted)}
+.plain li{margin:6px 0}
+.cta{text-align:center}.cta .btn{margin:6px}
+footer{color:var(--muted);font-size:14px;text-align:center;margin-top:28px}
+.top{display:flex;justify-content:flex-end;gap:8px;align-items:center}.top label{margin:0}
+@media (prefers-reduced-motion:no-preference){.cardface.pop{animation:pop .25s ease-out}@keyframes pop{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><label for="lang">Language</label><select id="lang" aria-label="Language of the cards and steps"></select></div>
+  <header>
+    <h1>Can't start? Make the start smaller.</h1>
+    <p class="lead">Four free little tools from the Focus Sprint app for a task that will not begin. Nothing to install, nothing saved, nothing sent anywhere.</p>
+  </header>
+
+  <section id="stuck" aria-labelledby="stuck-h">
+    <span class="tag">1 · I'm stuck</span>
+    <h2 id="stuck-h">Draw one card. Do only that for 2 minutes.</h2>
+    <p class="muted">30 tiny, slightly silly ways into any task. Don't shop for a better one.</p>
+    <div class="cardface" id="card" aria-live="polite">Press the button for your card.</div>
+    <button id="draw" type="button">Draw a card</button>
+  </section>
+
+  <section id="steps" aria-labelledby="steps-h">
+    <span class="tag">2 · Tiny steps</span>
+    <h2 id="steps-h">A task that feels huge, in 5 steps you can do now</h2>
+    <div class="row"><div><label for="task">Pick a task</label><select id="task"></select></div></div>
+    <ol class="steps" id="steplist"></ol>
+    <p class="muted" id="stepsdone" aria-live="polite" style="margin-top:12px"></p>
+  </section>
+
+  <section id="fit" aria-labelledby="fit-h">
+    <span class="tag">3 · Before I leave</span>
+    <h2 id="fit-h">How many sprints fit before you have to go?</h2>
+    <p class="muted">10 minutes are kept for shoes, keys and the door.</p>
+    <div class="row">
+      <div><label for="leave">I have to leave at</label><input id="leave" type="time"></div>
+      <div><label for="preset">Sprint length</label><select id="preset">
+        <option value="5,2">5 min, 2 min break</option><option value="10,2">10 min, 2 min break</option>
+        <option value="25,5" selected>25 min, 5 min break</option><option value="50,10">50 min, 10 min break</option></select></div>
+    </div>
+    <div class="result" id="fitout" aria-live="polite">Set the time you have to leave.</div>
+  </section>
+
+  <section id="guess" aria-labelledby="guess-h">
+    <span class="tag">4 · Time guess</span>
+    <h2 id="guess-h">How far off was your guess?</h2>
+    <p class="muted">Guess before you start, note the real time after. A few of these give you your own multiplier.</p>
+    <div class="row">
+      <div><label for="g">I guessed, minutes</label><input id="g" type="number" min="1" inputmode="numeric" value="15"></div>
+      <div><label for="a">It took, minutes</label><input id="a" type="number" min="1" inputmode="numeric" value="45"></div>
+      <div><label for="n">Next guess, minutes</label><input id="n" type="number" min="1" inputmode="numeric" value="20"></div>
+    </div>
+    <div class="result" id="guessout" aria-live="polite"></div>
+  </section>
+
+  <section class="cta" aria-labelledby="app-h">
+    <h2 id="app-h">Want this one tap away, with company?</h2>
+    <p class="lead">Focus Sprint starts a 5-minute sprint from your reminder, sits with you while you work and softly pauses the apps that pull you away. No account, no ads.</p>
+    <p><a class="btn" href="{{PLAY}}">Google Play</a><a class="btn" href="{{IOS}}">App Store</a><a class="btn sun" href="{{ABOUT}}">About the app</a></p>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+        <!--FAQ-->
+  </section>
+
+  <section aria-labelledby="all-h">
+    <h2 id="all-h">Everything on this page, as plain text</h2>
+    <h3>The 30 "I'm stuck" cards</h3>
+    <ol class="plain">
+          <!--CARDS-->
+    </ol>
+    <h3>10 tasks in five tiny steps</h3>
+    <ul class="plain">
+          <!--TASKS-->
+    </ul>
+  </section>
+
+  <footer>
+    <p>Texts and tools by Dre Dev, free to reuse with credit (CC BY 4.0). <a href="https://github.com/andronaft/focus-sprint-toolkit">Source and data on GitHub</a>.</p>
+    <p>Focus Sprint is a productivity tool, not a medical device. It does not diagnose or treat ADHD or any other condition.</p>
+  </footer>
+</main>
+<script>
+/*DATA*/
+const $ = (id) => document.getElementById(id);
+const langSel = $('lang');
+for (const [code, name] of Object.entries(LANGS)) langSel.add(new Option(name, code));
+const pref = (navigator.language || 'en').slice(0, 2);
+langSel.value = LANGS[pref] ? pref : 'en';
+let last = -1;
+
+function draw() {
+  const deck = CARDS[langSel.value];
+  let i = Math.floor(Math.random() * deck.length);
+  if (i === last) i = (i + 1 + Math.floor(Math.random() * (deck.length - 1))) % deck.length;
+  last = i;
+  const el = $('card');
+  el.textContent = deck[i];
+  el.lang = langSel.value;
+  el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
+  $('draw').textContent = 'Another card';
+}
+
+function fillTasks() {
+  const keep = $('task').value;
+  $('task').length = 0;
+  for (const t of TASKS[langSel.value]) $('task').add(new Option(t.emoji + ' ' + t.title, t.id));
+  if (keep) $('task').value = keep;
+  showSteps();
+}
+
+function showSteps() {
+  const t = TASKS[langSel.value].find((x) => x.id === $('task').value);
+  const list = $('steplist');
+  list.lang = langSel.value;
+  list.replaceChildren(...t.steps.map((s) => {
+    const li = document.createElement('li'), label = document.createElement('label'), box = document.createElement('input'), span = document.createElement('span');
+    box.type = 'checkbox'; span.textContent = s; label.append(box, span); li.append(label);
+    box.addEventListener('change', countSteps);
+    return li;
+  }));
+  countSteps();
+}
+
+function countSteps() {
+  const boxes = [...document.querySelectorAll('#steplist input')];
+  const done = boxes.filter((b) => b.checked).length;
+  $('stepsdone').textContent = done === 0 ? 'Start with the first one only.' : done === boxes.length ? 'All five. That was the whole task.' : done + ' of ' + boxes.length + ' done. That already counts.';
+}
+
+function fit() {
+  const v = $('leave').value;
+  if (!v) return;
+  const [h, m] = v.split(':').map(Number);
+  const now = new Date();
+  const leave = new Date(now); leave.setHours(h, m, 0, 0);
+  if (leave <= now) leave.setDate(leave.getDate() + 1);
+  const [s, b] = $('preset').value.split(',').map(Number);
+  const free = Math.floor((leave - now) / 60000) - 10;
+  const n = s <= 0 || free < s ? 0 : Math.floor((free + b) / (s + b));
+  const ready = new Date(leave - 10 * 60000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  const out = $('fitout');
+  out.replaceChildren();
+  const big = document.createElement('b'); big.textContent = n;
+  out.append(big, n === 1 ? ' sprint fits. ' : ' sprints fit. ', n === 0 ? 'Not even one of this length: try a shorter sprint, or just get ready. ' : '', 'Shoes on at ' + ready + '.');
+}
+
+function guess() {
+  const g = Number($('g').value), a = Number($('a').value), n = Number($('n').value);
+  const out = $('guessout');
+  out.replaceChildren();
+  if (!(g > 0) || !(a > 0)) { out.textContent = 'Fill in your guess and the real time.'; return; }
+  const ratio = Math.round((a / g) * 10) / 10;
+  const big = document.createElement('b'); big.textContent = '×' + ratio;
+  out.append(big, ratio > 1.05 ? ' It took ' + ratio + ' times your guess. ' : ratio < 0.95 ? ' You were faster than you thought. ' : ' Spot on. ');
+  if (n > 0) out.append('For a ' + n + '-minute guess, plan ' + Math.max(1, Math.round((n * ratio) / 5)) * 5 + ' minutes.');
+}
+
+const soon = new Date(Date.now() + 75 * 60000);
+$('leave').value = String(soon.getHours()).padStart(2, '0') + ':' + String(soon.getMinutes()).padStart(2, '0');
+$('draw').addEventListener('click', draw);
+$('task').addEventListener('change', showSteps);
+langSel.addEventListener('change', () => { last = -1; fillTasks(); if ($('draw').textContent !== 'Draw a card') draw(); });
+$('leave').addEventListener('input', fit); $('preset').addEventListener('change', fit);
+for (const id of ['g', 'a', 'n']) $(id).addEventListener('input', guess);
+fillTasks(); fit(); guess();
+</script>
+</body>
+</html>
